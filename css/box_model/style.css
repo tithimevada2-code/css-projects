@@ -1,0 +1,26 @@
+h1{
+    font-size: larger;
+    background-color: blueviolet;
+
+}
+img{
+    height: 300px;
+    width: 350px;
+    
+}
+
+
+.box1{
+    border: 10px solid blue;
+   width: 350px;
+   height: 300px;
+  
+
+}
+.perent{
+    margin: 40px;
+    background-color: chartreuse;
+   width: 400px;
+   height: 320px;
+   padding: 35px;
+}

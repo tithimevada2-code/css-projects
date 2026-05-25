@@ -1,0 +1,34 @@
+.perent{
+    background-color: darkgrey;
+    padding: 40px;
+    width: 415px;
+    text-align: center;
+
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+
+
+}
+.child{
+    background-color: white;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.socialicon{
+    padding: 2px 20px 0px 20px;
+    background-color: rgb(8, 145, 236);
+    margin: 20px;
+  display: flex;
+ gap: 20px;
+justify-content: center;
+
+    
+
+}

@@ -1,0 +1,136 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+    padding: 40px;
+}
+.contanier{
+    width: 90%;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border: 3px solid #000;
+}
+.banner{
+    background: #f1f1f1;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.banner img{
+    height: 250px;
+}
+.banner-text{
+    color: gray;
+    margin-bottom: 15px;
+}
+.search-box{
+    background: #fff;
+    padding: 10px;
+    width: 28px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.search-box input{
+    border: none;
+    outline: none;
+    width: 100px;
+}
+.banner-img img{
+    width: 100px;
+    height: 100px;
+
+}
+.top-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.filters{
+    display: flex;
+    gap: 10px;
+}
+.filters select{
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.product{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap:wrap;
+}
+.card{
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+
+}
+.card img{
+    width: 200px;
+    height: 150px;
+    margin: 10px 0;
+
+}
+.card small{
+    color: gray;
+
+}
+.card h4{
+    margin: 8px 0;
+    font-size: 16px;
+}
+.rating{
+    color: orange;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.rating span{
+    color: #555;
+
+}
+.price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.price h5{
+    font-size: 16px;
+}
+.price del{
+    color: gray;
+    font-size: 13px;
+}
+.price button{
+    background: #00b207;
+    color: #fff;
+    padding: 8px 15px;
+
+}
+.badge{
+    color: #ccc;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+
+}
+.discount{
+    background: green;
+    color: #fff;
+    font-size: 11px;
+    padding: 3px 7px;
+    border-radius: 4px;
+}

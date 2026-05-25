@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 80px 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+h1 {
+    width: 900px;
+    margin: 0 auto 20px;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+.main-box {
+    width: 900px;
+    margin: auto;
+    border: 4px solid black;
+}
+.parallax {
+    height: 380px;
+    background-image: url(https://images.pexels.com/photos/32871271/pexels-photo-32871271.jpeg);
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+.top-text {
+    background-color: rgba(80, 80, 80, 0);
+    color: white;
+    text-align: center;
+    padding: 18px 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+.linear {
+    height: 250px;
+    background: linear-gradient(to right, #ff884d, #4e239e)
+}
+.radial {
+    height: 250px;
+    background: radial-gradient(circle, #68ee0f,#0f4f91);
+}
+.conic{
+    height: 250px;
+    background: conic-gradient(from 90deg, rgb(153, 103, 11), rgb(146, 7, 7), rgb(36, 158, 63),blue);
+}
+.linear h2,
+.radial h2,
+.conic h2 {
+    margin: 0;
+    color: white;
+    font-size: 18px;
+}
+
+.text-block {
+    margin: 0;
+    padding: 14px;
+    font-size: 13px;
+
+}
+.highlight {
+    background-color: rgb(189, 16, 16);
+    border: 3px solid yellow;
+}
+.parent {
+    height: 130px;
+    text-align: center;
+    padding-top: 45px;
+}
+.parent h2 {
+    margin: 0 0 15px;
+    color: #555;
+    font-size: 20px;
+}
+.parent p {
+    margin: 0;
+    color: #555;
+    font-size: 13px;
+}
